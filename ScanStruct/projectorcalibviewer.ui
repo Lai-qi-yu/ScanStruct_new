@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ProjectorCalibViewer</class>
+ <widget class="QWidget" name="ProjectorCalibViewer">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>912</width>
+    <height>1140</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>投影仪标定点显示</string>
+  </property>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

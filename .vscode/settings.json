@@ -1,0 +1,6 @@
+{
+    "cmake.options.statusBarVisibility": "visible",
+    "cmake.configureOnOpen": true,
+    "cmake.useCMakePresets": "always",
+    "cmake.parallelJobs": 0
+}

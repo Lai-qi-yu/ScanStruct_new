@@ -1,0 +1,27 @@
+.cache/
+.worktrees/
+build/
+CMakeLists.txt.user*
+.vs/
+out/
+
+# 部署包
+deploy/
+deploy.7z
+deploy.bat
+
+# 助手工具目录
+.sisyphus/
+.claude/
+
+docs/
+generate_patterns.py
+
+# 根目录运行时 DLL（相机SDK/OpenCV 依赖，POST_BUILD 拷贝源，不入库）
+/MVCamProptySheet.dll
+/MVGigE.dll
+/MVTickDlg.dll
+/opencv_world480.dll
+
+# 图案生成实验产物
+patterns_4step_out/

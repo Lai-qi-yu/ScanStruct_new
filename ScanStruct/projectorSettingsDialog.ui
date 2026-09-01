@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ProjectorSettingsDialog</class>
+ <widget class="QDialog" name="ProjectorSettingsDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>380</width>
+    <height>320</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>投影仪设置</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(240, 240, 240);</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <!-- Flash 图片切换 -->
+   <item>
+    <widget class="QGroupBox" name="grpPattern">
+     <property name="title">
+      <string>Flash 图片显示</string>
+     </property>
+     <layout class="QFormLayout" name="formPattern">
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelPatternIndex">
+        <property name="text">
+         <string>图片索引:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <layout class="QHBoxLayout" name="hlPattern">
+        <item>
+         <widget class="QSpinBox" name="spPatternIndex">
+          <property name="minimum">
+           <number>0</number>
+          </property>
+          <property name="maximum">
+           <number>99</number>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnSwitchPattern">
+          <property name="text">
+           <string>切换显示</string>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">background-color:rgb(95, 107, 152); color:rgb(255,255,255);</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <!-- LED 亮度 -->
+   <item>
+    <widget class="QGroupBox" name="grpLed">
+     <property name="title">
+      <string>LED 亮度 (0-255)</string>
+     </property>
+     <layout class="QFormLayout" name="formLed">
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelLedRed">
+        <property name="text">
+         <string>Red:</string>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(200, 0, 0);</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QSpinBox" name="spLedRed">
+        <property name="minimum">
+         <number>0</number>
+        </property>
+        <property name="maximum">
+         <number>255</number>
+        </property>
+        <property name="value">
+         <number>150</number>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="labelLedGreen">
+        <property name="text">
+         <string>Green:</string>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(0, 160, 0);</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QSpinBox" name="spLedGreen">
+        <property name="minimum">
+         <number>0</number>
+        </property>
+        <property name="maximum">
+         <number>255</number>
+        </property>
+        <property name="value">
+         <number>150</number>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="labelLedBlue">
+        <property name="text">
+         <string>Blue:</string>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(0, 0, 200);</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QSpinBox" name="spLedBlue">
+        <property name="minimum">
+         <number>0</number>
+        </property>
+        <property name="maximum">
+         <number>255</number>
+        </property>
+        <property name="value">
+         <number>150</number>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0" colspan="2">
+       <layout class="QHBoxLayout" name="hlLedButtons">
+        <item>
+         <widget class="QPushButton" name="btnApplyLed">
+          <property name="text">
+           <string>应用亮度</string>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">background-color:rgb(95, 107, 152); color:rgb(255,255,255);</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnRefresh">
+          <property name="text">
+           <string>从设备读取</string>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">background-color:rgb(95, 107, 152); color:rgb(255,255,255);</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <!-- 状态信息 -->
+   <item>
+    <widget class="QLabel" name="labelStatus">
+     <property name="styleSheet">
+      <string notr="true">color: rgb(80, 80, 80); font-size: 11px;</string>
+     </property>
+     <property name="text">
+      <string>就绪</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="hlButtons">
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnClose">
+       <property name="text">
+        <string>关闭</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
